@@ -36,6 +36,7 @@
           <li><a href="#servicios">Servicios</a></li>
           <li><a href="#galeria">Galeria</a></li>
           <li><a href="#faq">FAQ</a></li>
+          <li><button class="nav-login" id="btnLogin" type="button">Iniciar sesion</button></li>
           <li><a class="nav-cta" href="#contacto">Solicitar demo</a></li>
         </ul>
       </nav>
@@ -162,6 +163,32 @@
         <a href="#inicio">Volver arriba</a>
       </div>
     </footer>
+
+    <div class="modal" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginTitle" hidden>
+      <div class="modal-content">
+        <button class="closeLogin" type="button" aria-label="Cerrar inicio de sesion">&times;</button>
+        <h2 id="loginTitle">Iniciar sesion</h2>
+        <form id="loginForm">
+          <label>
+            <span>Correo</span>
+            <input type="email" name="email" autocomplete="email" required />
+          </label>
+          <label>
+            <span>Contrasena</span>
+            <input type="password" name="password" autocomplete="current-password" required />
+          </label>
+          <label>
+            <span>Perfil</span>
+            <select name="role" required>
+              <option value="administrador">Administrador</option>
+              <option value="director">Director</option>
+              <option value="aspirante">Aspirante</option>
+            </select>
+          </label>
+          <button class="btn btn-primary" type="submit">Ingresar</button>
+        </form>
+      </div>
+    </div>
 
     <div class="lightbox" data-lightbox hidden>
       <button type="button" class="lightbox-close" data-lightbox-close aria-label="Cerrar vista ampliada">×</button>
