@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0b0f" />
+    <title>Panel FMK | Plataforma federativa</title>
+    <link rel="icon" href="assets/icons/logo-fmk.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/admin.css" />
+  </head>
+  <body class="admin-shell">
+    <aside class="sidebar" aria-label="Menu administrativo">
+      <a class="brand admin-brand" href="index.html">
+        <img src="assets/icons/logo-fmk.svg" alt="" width="42" height="42" />
+        <span>FMK Global</span>
+      </a>
+      <nav id="adminNav"></nav>
+    </aside>
+
+    <main class="workspace">
+      <header class="workspace-header">
+        <button class="mobile-menu" type="button" id="toggleSidebar">Menu</button>
+        <div>
+          <p class="eyebrow">Federacion Mundial de Karate</p>
+          <h1 id="viewTitle">Dashboard</h1>
+        </div>
+        <div class="user-chip">Administrador</div>
+      </header>
+
+      <section id="view" class="view-panel" aria-live="polite"></section>
+    </main>
+
+    <div class="modal" id="paymentModal" role="dialog" aria-modal="true" hidden>
+      <div class="modal-content admin-modal">
+        <button class="closeLogin" type="button" data-close-modal aria-label="Cerrar">&times;</button>
+        <h2>Registrar pago</h2>
+        <form id="paymentForm" class="admin-form compact-form"></form>
+      </div>
+    </div>
+
+    <template id="tableTemplate">
+      <div class="module-toolbar">
+        <input data-search type="search" placeholder="Buscar" />
+        <select data-filter></select>
+        <button class="btn btn-secondary" data-export="pdf" type="button">Exportar PDF</button>
+        <button class="btn btn-secondary" data-export="excel" type="button">Exportar Excel</button>
+      </div>
+      <div class="table-wrap"><table><thead></thead><tbody></tbody></table></div>
+      <div class="pagination">
+        <button class="btn btn-secondary" data-prev type="button">Anterior</button>
+        <span data-page></span>
+        <button class="btn btn-secondary" data-next type="button">Siguiente</button>
+      </div>
+    </template>
+
+    <script src="js/admin.js" defer></script>
+  </body>
+</html>
